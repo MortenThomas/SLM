@@ -1,3 +1,18 @@
+# Problem Hook & Value Proposition (Module 1)
+
+## Responses
+- **Chosen path, which scenario are you committing to? (StreamLine or RouteLogic, or your own):** RouteLogic Velocity
+- **Strategic crisis, based on the brief, if the company does nothing for 12 months, what happens to its market position?:** Frontline adoption declines. Coordinators develop workarounds, rely on manual processes or avoid parts of the platform. The gap between what the system can do and what users actually achieve widens.
+- **Moment of misery, what is the user likely doing outside the product (Google, spreadsheets, a competitor) because your tool isn’t serving them?:** The user is no longer relying on RouteLogic alone to get their job done. They are working around it.
+
+When RouteLogic becomes too complex or time-consuming, frontline logistics coordinators start looking outside the product for faster ways to complete everyday tasks. Using Excel to export data, track shipments  and maintaining separate opreational overviews
+- **Problem hook, summarize the business risk and user pain into one urgent sentence.:** We must solve the risk of customer churn and competitive displacement by restoring RouteLogic's value as a fast, efficient logistics platform.
+- **Value proposition, based on the proposed initiative (Spotlight or Velocity), what is the new value and why is it urgent to launch now?:** e will deliver a faster, simpler and more intuitive RouteLogic experience that reduces administrative effort.
+
+## Cold-read your own hook
+- **Is the business risk high enough to justify a new initiative, a high-stakes threat, or a minor inconvenience?:** _(not filled in)_
+- **Is the moment of misery a systemic problem or just an edge case?:** _(not filled in)_
+- **Does the value proposition actually remove the obstacle you identified, or is it a generic feature?:** _(not filled in)_
 # Problem Hook & Value Proposition: [StreamLine / RouteLogic / your initiative]
 
 > **Module 1 · ★ Deliverable 1.** Repo file `01-product-thinking/problem-hook.md` — part of your submission.
