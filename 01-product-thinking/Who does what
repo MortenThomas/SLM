@@ -1,0 +1,51 @@
+# Who does what now? PM work in an AI-enabled world
+
+**Group:** Group 4  
+**Members:** Morten Kristensen, Danish Hashmi, Vishwas Prabhakar, Arun Vandal, Mayuresh Tendulkar
+
+## The tasks
+
+| Stage | Task | How much AI | Who |
+|---|---|---|---|
+| Discover | 1. Run a user interview | Keep human | Always: Product manager, Designer; Sometimes: Engineer, Data scientist |
+| Discover | 2. Summarise user interviews | Automate | — |
+| Discover | 3. Analyse support tickets for patterns | Augment | Always: Product manager; Sometimes: Designer, Engineer, Data scientist |
+| Discover | 4. Analyse funnel and usage data | Augment | Always: Product manager; Sometimes: Designer, Engineer, Data scientist |
+| Discover | 5. Competitive analysis | Augment | Always: Product manager; Sometimes: Data scientist; Never: Designer, Engineer |
+| Plan | 6. Define a product strategy | Keep human | Always: Product manager; Never: Designer, Engineer, Data scientist |
+| Plan | 7. Set the north star and success metrics | Augment | Always: Product manager; Sometimes: Engineer; Never: Designer, Data scientist |
+| Plan | 8. Prioritise the roadmap, and decide what’s not on it | Augment | Always: Product manager; Never: Designer, Engineer, Data scientist |
+| Plan | 9. Write a PRD or product one-pager | Augment | Always: Product manager; Never: Designer, Engineer, Data scientist |
+| Plan | 10. Build a clickable prototype | Automate | Always: Designer, Product manager, Engineer, Data scientist |
+| Plan | 11. Present a roadmap to a senior stakeholder | Keep human | Always: Product manager; Sometimes: Designer, Engineer, Data scientist |
+| Plan | 12. Say no to a senior stakeholder | Keep human | Always: Product manager; Never: Designer, Engineer, Data scientist |
+| Build | 13. Make the final call on the design | Keep human | Always: Product manager, Engineer; Never: Designer, Data scientist |
+| Build | 14. Choose the technical architecture | Augment | Always: Engineer; Sometimes: Product manager; Never: Designer, Data scientist |
+| Build | 15. Turn a PRD into user stories and acceptance criteria | Augment | Always: Product manager; Sometimes: Designer, Engineer, Data scientist |
+| Build | 16. Groom the backlog and write Jira tickets | Augment | Always: Product manager, Engineer; Sometimes: Data scientist; Never: Designer |
+| Build | 17. Ship production code | Automate | Always: Engineer; Sometimes: Product manager; Never: Designer, Data scientist |
+| Launch and learn | 18. Write release notes | Automate | Sometimes: Product manager, Engineer; Never: Designer, Data scientist |
+| Launch and learn | 19. Write launch and enablement material | Augment | Sometimes: Product manager, Engineer; Never: Designer, Data scientist |
+| Launch and learn | 20. Write status updates for stakeholders | Augment | Always: Product manager; Sometimes: Data scientist; Never: Designer, Engineer |
+| Launch and learn | 21. Decide to ship, iterate or kill | Keep human | Always: Product manager, Engineer; Sometimes: Designer; Never: Data scientist |
+
+## How much AI
+
+4 automated · 11 augmented · 6 kept human (of 21)
+
+## Our job descriptions
+
+| Role | Always | Sometimes | Never |
+|---|---|---|---|
+| Product manager | Run a user interview; Analyse support tickets for patterns; Analyse funnel and usage data; Competitive analysis; Define a product strategy; Set the north star and success metrics; Prioritise the roadmap, and decide what’s not on it; Write a PRD or product one-pager; Build a clickable prototype; Present a roadmap to a senior stakeholder; Say no to a senior stakeholder; Make the final call on the design; Turn a PRD into user stories and acceptance criteria; Groom the backlog and write Jira tickets; Write status updates for stakeholders; Decide to ship, iterate or kill | Choose the technical architecture; Ship production code; Write release notes; Write launch and enablement material | — |
+| Designer | Run a user interview; Build a clickable prototype | Analyse support tickets for patterns; Analyse funnel and usage data; Present a roadmap to a senior stakeholder; Turn a PRD into user stories and acceptance criteria; Decide to ship, iterate or kill | Competitive analysis; Define a product strategy; Set the north star and success metrics; Prioritise the roadmap, and decide what’s not on it; Write a PRD or product one-pager; Say no to a senior stakeholder; Make the final call on the design; Choose the technical architecture; Groom the backlog and write Jira tickets; Ship production code; Write release notes; Write launch and enablement material; Write status updates for stakeholders |
+| Engineer | Build a clickable prototype; Make the final call on the design; Choose the technical architecture; Groom the backlog and write Jira tickets; Ship production code; Decide to ship, iterate or kill | Run a user interview; Analyse support tickets for patterns; Analyse funnel and usage data; Set the north star and success metrics; Present a roadmap to a senior stakeholder; Turn a PRD into user stories and acceptance criteria; Write release notes; Write launch and enablement material | Competitive analysis; Define a product strategy; Prioritise the roadmap, and decide what’s not on it; Write a PRD or product one-pager; Say no to a senior stakeholder; Write status updates for stakeholders |
+| Data scientist | Build a clickable prototype | Run a user interview; Analyse support tickets for patterns; Analyse funnel and usage data; Competitive analysis; Present a roadmap to a senior stakeholder; Turn a PRD into user stories and acceptance criteria; Groom the backlog and write Jira tickets; Write status updates for stakeholders | Define a product strategy; Set the north star and success metrics; Prioritise the roadmap, and decide what’s not on it; Write a PRD or product one-pager; Say no to a senior stakeholder; Make the final call on the design; Choose the technical architecture; Ship production code; Write release notes; Write launch and enablement material; Decide to ship, iterate or kill |
+
+**Step 1, the task we argued about longest:** 
+
+**Where we disagreed most:** We didn't really disagree, but some questions was a bit ambiguous, so answers might very depending on the feature or change.
+
+## Takeaway: what changes for our team
+
+We are more flexible and using different roles as contributor. 
