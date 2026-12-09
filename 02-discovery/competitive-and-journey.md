@@ -50,6 +50,8 @@ To complete daily routes quickly and accurately without technical interruptions.
 2. True Offline Resilience: Delivers consumer-grade speed and reliability even in dead zones, removing any reason to fall back on paper or third-party maps.
 3. Unified Live Visibility: Syncs field updates directly to coordinators in real time, replacing scattered shadow texts with clean, reliable enterprise reporting.
 
+<img width="708" height="966" alt="image" src="https://github.com/user-attachments/assets/ff0bba89-6182-4af1-84c8-f569cdfb5e4d" />
+
 https://lens.usercontent.google.com/banana?agsi=CqwBL2Zvb3RwcmludHMtcHJvZC1zZWFyY2gtbXVsdGltb2RhbC11c2VyLXVwbG9hZHMtZXBoZW1lcmFsLWdhaWEtY2xvbmUvZ2xvYmFsOjowMDAwNTVjZmVjNzAwMjZkOjAwMDAwMTY3OjE6OTMzOTVmOGUzYjM5ZmU3NjowMDAwNTVjZmVjNzAwMjZkOjAwMDAwNTY0NmI0MDMzNjg6MDAwNjYyMmZhODVmNjhlZhACGAEiCXRleHQvaHRtbCoQam91cm5leS1tYXAuaHRtbA==
 mpetitive-and-journey.md…]()
 # Competitive Analysis & Journey Map
