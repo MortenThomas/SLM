@@ -93,11 +93,14 @@ _____
 ## PRD snippets
 
 _The key elements of your simplified PRD._
+<img width="1289" height="684" alt="image" src="https://github.com/user-attachments/assets/67117a85-993d-466c-86ea-f1269b42f55d" />
 
 _____
 
 ## Wireframes / prototype
 
 _A visual or interactive model of your proposed solution._
+<img width="1220" height="1022" alt="image" src="https://github.com/user-attachments/assets/a8d02aa0-cd1b-4ea5-829a-0af9cd1842f6" />
 
 _[screenshot or link to your prototype]_
+file:///C:/Users/MOKR/Downloads/routelogic-velocity-prototype-v2.html
